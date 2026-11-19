@@ -1,0 +1,32 @@
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+  - r
+dependencies:
+  - conda-forge::r-base
+  - conda-forge::r-seurat
+  # there is a bug in 2.2.3. Newer and older version are unaffected and can be used but as of 2026/11/03 only 2.2.4 is not available in conda-forge. see: https://github.com/satijalab/seurat/issues/10527
+  - conda-forge::r-sp<2.2_3
+  - conda-forge::r-sf
+  - bioconda::bioconductor-glmgampoi
+  - bioconda::r-presto
+  - conda-forge::r-tidyverse
+  - conda-forge::r-ggplot2
+  - conda-forge::r-optparse
+  - conda-forge::r-ggrastr
+  - conda-forge::r-ggpubr
+  - conda-forge::r-future
+  - conda-forge::r-future.apply
+  - conda-forge::r-progressr
+  - conda-forge::r-ggtext
+  - conda-forge::r-ggh4x
+  - conda-forge::r-scales
+  - conda-forge::r-kde1d
+  - conda-forge::r-r.utils
+  - conda-forge::r-epitools
+  - conda-forge::r-effectsize
+  - conda-forge::r-fitdistrplus
+  - conda-forge::r-sccustomize
+  - conda-forge::r-data.table
+  - conda-forge::r-magrittr
